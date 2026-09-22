@@ -4,6 +4,7 @@ The LightBulb project is a simple web application built using HTML, CSS, and Jav
 
 This project is beginner-friendly and useful for students learning front-end web development.
 
+----
 🚀 Features
 
 
@@ -17,6 +18,7 @@ Simple and responsive design
 
 Beginner-friendly JavaScript logic
 
+----
 🛠️ Technologies Used
 
 
@@ -26,6 +28,7 @@ CSS – Styling and layout
 
 JavaScript – Functionality and interaction
 
+----
 📂 Project Structure
 
 
@@ -35,16 +38,28 @@ LightBulb/
 │── click.mp3
 │── README.md
 
+----
 ⚙️ How to Run the Project
 
 
 Download or clone the repository:
 git clone https://github.com/anjila-in-github/lightbulb.git
+
+
 Open the project folder.
+
+
 Double-click index.html
+
+
+
 or
+
+
+
 Right-click → Open with Browser
 
+----
 🎯 Learning Objectives
 
 
@@ -56,6 +71,7 @@ Use JavaScript for DOM manipulation
 
 Build a simple interactive web project
 
+----
 
 🔮 Future Improvements
 
@@ -66,6 +82,7 @@ Make mobile responsive
 
 Add dark/light mode
 
+-----
 👩‍💻 Author
 
 Anjila Shrestha
